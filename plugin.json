@@ -1,0 +1,17 @@
+{
+  "name": "mob-ci-cd-fastlane-signing",
+  "displayName": "Automating iOS/Android Builds, Code Signing, and Fastlane Releases (Tự động hóa Build iOS/Android, Ký Mã và Phát hành với Fastlane)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-ci-cd-fastlane-signing",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automating iOS/Android Builds, Code Signing, and Fastlane Releases | Tự động hóa Build iOS/Android, Ký Mã và Phát hành với Fastlane - Tự động hóa quá trình build iOS và Android tái lập",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-ci-cd-fastlane-signing (Tự động hóa Build iOS/Android, Ký Mã và Phát hành với Fastlane) to my current task",
+    "Validate inputs and checklist for mob-ci-cd-fastlane-signing"
+  ]
+}
